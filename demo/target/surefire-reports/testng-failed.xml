@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Api Testing Regression ]" verbose="0">
+  <test thread-count="5" name="Ui Automations(failed)" verbose="0">
+    <classes>
+      <class name="OrangeHrm.Admin.UserTest.UserListTest">
+        <methods>
+          <include name="beforemethod"/>
+          <include name="verifyUsersHasEditIcon"/>
+          <include name="aftermethod"/>
+          <include name="beforeSuite"/>
+          <include name="VarifyUserNameIsNull"/>
+          <include name="VerifyDeleteIcon"/>
+          <include name="VerifyUserNamesAreInDescendingOrder"/>
+          <include name="verifyUsersHasDeleteIcon"/>
+          <include name="VerifyUserNamesAreInAsendingOrder"/>
+        </methods>
+      </class> <!-- OrangeHrm.Admin.UserTest.UserListTest -->
+    </classes>
+  </test> <!-- Ui Automations(failed) -->
+</suite> <!-- Failed suite [Api Testing Regression ] -->

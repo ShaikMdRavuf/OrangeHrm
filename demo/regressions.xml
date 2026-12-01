@@ -1,0 +1,18 @@
+<suite name = "Api Testing Regression ">
+    <test name ="Api Tests">
+        <classes>
+            <class name ="OrangeHrm.api.UserApiTest"> </class> 
+            <class name ="OrangeHrm.api.ApiTest"> </class>
+        </classes>
+    </test>
+
+    <test name="Ui Automations">       
+              <classes>
+                      <class name="OrangeHrm.Admin.UserTest.AddNewUserTest"/>  
+                      <class name="OrangeHrm.Admin.UserTest.UserListTest"/>
+                      <class name="OrangeHrm.Admin.Education.AddEducationTest"/>
+                      <class name="OrangeHrm.Admin.Qualifications.AddLicenceTest"/>
+              </classes>
+      </test>
+
+</suite>

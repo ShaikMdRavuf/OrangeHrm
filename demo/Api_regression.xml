@@ -1,0 +1,12 @@
+<suite name = "Api Testing Regression ">
+    <test>
+        <classes>
+
+            <class name ="OrangeHrm.api.UserApiTest"> </class> 
+            <class name ="OrangeHrm.api.ApiTest"> </class>
+        
+        </classes>
+
+    </test>
+
+</suite>

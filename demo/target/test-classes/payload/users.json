@@ -1,0 +1,10 @@
+{
+    "id":"12345",
+    "username":"shan@123 ",
+    "firstName":"shan",
+    "lastname":"chan",
+    "email":"shanchan@gmail.com",
+    "password":"1234567890",
+    "phone":"1234567890",
+    "userStatus":1
+}

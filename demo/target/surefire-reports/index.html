@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 6 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Api_Testing_Regression_" class="navigator-link">
+              <span class="suite-name border-failed">Api Testing Regression </span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Api_Testing_Regression_" class="navigator-link ">
+                    <span>D:\work_space\OrangeHrm\demo\regressions.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Api_Testing_Regression_" class="navigator-link ">
+                    <span class="test-stats">2 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Api_Testing_Regression_" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Api_Testing_Regression_" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Api_Testing_Regression_" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Api_Testing_Regression_" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Api_Testing_Regression_" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">26 methods, 6 failed,   20 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Api_Testing_Regression_" class="hide-methods failed suite-Api_Testing_Regression_"> (hide)</a> <!-- hide-methods failed suite-Api_Testing_Regression_ -->
+                      <a href="#" panel-name="suite-Api_Testing_Regression_" class="show-methods failed suite-Api_Testing_Regression_"> (show)</a> <!-- show-methods failed suite-Api_Testing_Regression_ -->
+                    </span>
+                    <div class="method-list-content failed suite-Api_Testing_Regression_">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="VarifyUserNameIsNull">VarifyUserNameIsNull</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="VerifyDeleteIcon">VerifyDeleteIcon</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="VerifyUserNamesAreInAsendingOrder">VerifyUserNamesAreInAsendingOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="VerifyUserNamesAreInDescendingOrder">VerifyUserNamesAreInDescendingOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="verifyUsersHasDeleteIcon">verifyUsersHasDeleteIcon</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="verifyUsersHasEditIcon">verifyUsersHasEditIcon</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Api_Testing_Regression_ -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Api_Testing_Regression_" class="hide-methods passed suite-Api_Testing_Regression_"> (hide)</a> <!-- hide-methods passed suite-Api_Testing_Regression_ -->
+                      <a href="#" panel-name="suite-Api_Testing_Regression_" class="show-methods passed suite-Api_Testing_Regression_"> (show)</a> <!-- show-methods passed suite-Api_Testing_Regression_ -->
+                    </span>
+                    <div class="method-list-content passed suite-Api_Testing_Regression_">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="VerifyEditUserDetails">VerifyEditUserDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.Education.AddEducationTest" class="method navigator-link" hash-for-method="addEducation">addEducation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.Qualifications.AddLicenceTest" class="method navigator-link" hash-for-method="addLicence">addLicence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="checkFilters">checkFilters</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="deleteStoreId">deleteStoreId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="getPetApiTest">getPetApiTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="getStoreId">getStoreId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="getStoreInventoryApi">getStoreInventoryApi</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="postPetApiTest">postPetApiTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="postStoreOrderApi">postStoreOrderApi</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.UserApiTest" class="method navigator-link" hash-for-method="put_UpdateUserByUsername">put_UpdateUserByUsername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.UserApiTest" class="method navigator-link" hash-for-method="put_UpdateUserWithEmptyUserId">put_UpdateUserWithEmptyUserId</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.UserApiTest" class="method navigator-link" hash-for-method="put_UpdateUserWithValiduserid(id, null)">put_UpdateUserWithValiduserid(id, null)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.UserApiTest" class="method navigator-link" hash-for-method="put_UpdateUserWithValiduserid(id, 123456)">put_UpdateUserWithValiduserid(id, 123456)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.UserApiTest" class="method navigator-link" hash-for-method="put_UpdateUserWithValiduserid(id, )">put_UpdateUserWithValiduserid(id, )</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="searchStatus">searchStatus</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="searchUserRole">searchUserRole</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.api.ApiTest" class="method navigator-link" hash-for-method="verifyAPI">verifyAPI</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="verifyUserNameIsUniqueInTheList">verifyUserNameIsUniqueInTheList</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Api_Testing_Regression_" title="OrangeHrm.Admin.UserTest.UserListTest" class="method navigator-link" hash-for-method="verifyUserStatusIsNotNull">verifyUserStatusIsNotNull</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Api_Testing_Regression_ -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Api_Testing_Regression_" class="panel Api_Testing_Regression_">
+          <div class="suite-Api_Testing_Regression_-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">OrangeHrm.Admin.UserTest.UserListTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VarifyUserNameIsNull">
+                  </a> <!-- VarifyUserNameIsNull -->
+                  <span class="method-name">VarifyUserNameIsNull</span>
+                  <div class="stack-trace">java.lang.AssertionError: 4 UserNamesList are Null  expected [true] but found [false]
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserNameIsNotNull(UserListPage.java:62)
+	at OrangeHrm.Admin.UserTest.UserListTest.VarifyUserNameIsNull(UserListTest.java:201)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyDeleteIcon">
+                  </a> <!-- VerifyDeleteIcon -->
+                  <span class="method-name">VerifyDeleteIcon</span>
+                  <div class="stack-trace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.37)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.25.0&apos;, revision: &apos;8a8aea2337&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;27&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4e159c8946f6bd7080892bb75fe9b223, isElementDisplayed {id=f.1610176E06ADB4D511C794A42DC8AED3.d.D182A8D8E985CFDDB121DE705757AC65.e.2868}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\shaik\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61699}, goog:processID: 20296, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61699/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4e159c8946f6bd7080892bb75fe9b223)] -&gt; xpath: //div[text()=&apos;add_usr_09b4cb0a&apos;]/ancestor::div[@class=&apos;oxd-table-card&apos;]//button[1]]
+Session ID: 4e159c8946f6bd7080892bb75fe9b223
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at core.UIBasePage.clickElement(UIBasePage.java:78)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.clickOnRandomUserToDelete(UserListPage.java:185)
+	at OrangeHrm.Admin.UserTest.UserListTest.VerifyDeleteIcon(UserListTest.java:288)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyUserNamesAreInAsendingOrder">
+                  </a> <!-- VerifyUserNamesAreInAsendingOrder -->
+                  <span class="method-name">VerifyUserNamesAreInAsendingOrder</span>
+                  <div class="stack-trace">java.lang.AssertionError:  UserNames are not sorted : Lists differ at element [29]: qaemp17961061559151 != qa_api_ess_user expected [qaemp17961061559151] but found [qa_api_ess_user]
+	at core.UIBasePage.checkOrderOfText(UIBasePage.java:148)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyOrder_Asc_Desc(UserListPage.java:134)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUsernameIsAscendingOrder(UserListPage.java:138)
+	at OrangeHrm.Admin.UserTest.UserListTest.VerifyUserNamesAreInAsendingOrder(UserListTest.java:256)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyUserNamesAreInDescendingOrder">
+                  </a> <!-- VerifyUserNamesAreInDescendingOrder -->
+                  <span class="method-name">VerifyUserNamesAreInDescendingOrder</span>
+                  <div class="stack-trace">java.lang.AssertionError:  UserNames are not sorted : Lists differ at element [0]: add_usr_09b4cb0a != umdjd expected [add_usr_09b4cb0a] but found [umdjd]
+	at core.UIBasePage.checkOrderOfText(UIBasePage.java:148)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyOrder_Asc_Desc(UserListPage.java:134)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUsernameIsDescendingOrder(UserListPage.java:142)
+	at OrangeHrm.Admin.UserTest.UserListTest.VerifyUserNamesAreInDescendingOrder(UserListTest.java:267)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUsersHasDeleteIcon">
+                  </a> <!-- verifyUsersHasDeleteIcon -->
+                  <span class="method-name">verifyUsersHasDeleteIcon</span>
+                  <div class="stack-trace">java.lang.AssertionError: 16 missing of Edit icons expected [true] but found [false]
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserHasEditIcon(UserListPage.java:82)
+	at OrangeHrm.Admin.UserTest.UserListTest.verifyUsersHasDeleteIcon(UserListTest.java:234)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUsersHasEditIcon">
+                  </a> <!-- verifyUsersHasEditIcon -->
+                  <span class="method-name">verifyUsersHasEditIcon</span>
+                  <div class="stack-trace">java.lang.AssertionError: 15 missing of Edit icons expected [true] but found [false]
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserHasEditIcon(UserListPage.java:82)
+	at OrangeHrm.Admin.UserTest.UserListTest.verifyUsersHasEditIcon(UserListTest.java:220)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Api_Testing_Regression_-class-failed -->
+          <div class="suite-Api_Testing_Regression_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">OrangeHrm.Admin.Qualifications.AddLicenceTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addLicence">
+                  </a> <!-- addLicence -->
+                  <span class="method-name">addLicence</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Api_Testing_Regression_-class-passed -->
+          <div class="suite-Api_Testing_Regression_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">OrangeHrm.api.UserApiTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="put_UpdateUserByUsername">
+                  </a> <!-- put_UpdateUserByUsername -->
+                  <span class="method-name">put_UpdateUserByUsername</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="put_UpdateUserWithEmptyUserId">
+                  </a> <!-- put_UpdateUserWithEmptyUserId -->
+                  <span class="method-name">put_UpdateUserWithEmptyUserId</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="put_UpdateUserWithValiduserid(id, null)">
+                  </a> <!-- put_UpdateUserWithValiduserid(id, null) -->
+                  <span class="method-name">put_UpdateUserWithValiduserid</span>
+                  <span class="parameters">(id,null)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="put_UpdateUserWithValiduserid(id, 123456)">
+                  </a> <!-- put_UpdateUserWithValiduserid(id, 123456) -->
+                  <span class="method-name">put_UpdateUserWithValiduserid</span>
+                  <span class="parameters">(id,123456)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="put_UpdateUserWithValiduserid(id, )">
+                  </a> <!-- put_UpdateUserWithValiduserid(id, ) -->
+                  <span class="method-name">put_UpdateUserWithValiduserid</span>
+                  <span class="parameters">(id,)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Api_Testing_Regression_-class-passed -->
+          <div class="suite-Api_Testing_Regression_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">OrangeHrm.api.ApiTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteStoreId">
+                  </a> <!-- deleteStoreId -->
+                  <span class="method-name">deleteStoreId</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getPetApiTest">
+                  </a> <!-- getPetApiTest -->
+                  <span class="method-name">getPetApiTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getStoreId">
+                  </a> <!-- getStoreId -->
+                  <span class="method-name">getStoreId</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getStoreInventoryApi">
+                  </a> <!-- getStoreInventoryApi -->
+                  <span class="method-name">getStoreInventoryApi</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="postPetApiTest">
+                  </a> <!-- postPetApiTest -->
+                  <span class="method-name">postPetApiTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="postStoreOrderApi">
+                  </a> <!-- postStoreOrderApi -->
+                  <span class="method-name">postStoreOrderApi</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAPI">
+                  </a> <!-- verifyAPI -->
+                  <span class="method-name">verifyAPI</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Api_Testing_Regression_-class-passed -->
+          <div class="suite-Api_Testing_Regression_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">OrangeHrm.Admin.Education.AddEducationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addEducation">
+                  </a> <!-- addEducation -->
+                  <span class="method-name">addEducation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Api_Testing_Regression_-class-passed -->
+          <div class="suite-Api_Testing_Regression_-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">OrangeHrm.Admin.UserTest.UserListTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyEditUserDetails">
+                  </a> <!-- VerifyEditUserDetails -->
+                  <span class="method-name">VerifyEditUserDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkFilters">
+                  </a> <!-- checkFilters -->
+                  <span class="method-name">checkFilters</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchStatus">
+                  </a> <!-- searchStatus -->
+                  <span class="method-name">searchStatus</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchUserRole">
+                  </a> <!-- searchUserRole -->
+                  <span class="method-name">searchUserRole</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserNameIsUniqueInTheList">
+                  </a> <!-- verifyUserNameIsUniqueInTheList -->
+                  <span class="method-name">verifyUserNameIsUniqueInTheList</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserStatusIsNotNull">
+                  </a> <!-- verifyUserStatusIsNotNull -->
+                  <span class="method-name">verifyUserStatusIsNotNull</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Api_Testing_Regression_-class-passed -->
+        </div> <!-- panel Api_Testing_Regression_ -->
+        <div panel-name="test-xml-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\work_space\OrangeHrm\demo\regressions.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Api Testing Regression &quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Api Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;OrangeHrm.api.UserApiTest&quot;/&gt;
+      &lt;class name=&quot;OrangeHrm.api.ApiTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Api Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Ui Automations&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;OrangeHrm.Admin.UserTest.AddNewUserTest&quot;/&gt;
+      &lt;class name=&quot;OrangeHrm.Admin.UserTest.UserListTest&quot;/&gt;
+      &lt;class name=&quot;OrangeHrm.Admin.Education.AddEducationTest&quot;/&gt;
+      &lt;class name=&quot;OrangeHrm.Admin.Qualifications.AddLicenceTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Ui Automations --&gt;
+&lt;/suite&gt; &lt;!-- Api Testing Regression  --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Api Testing Regression </span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Api Tests (2 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Ui Automations (4 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Api Testing Regression </span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Api Testing Regression </span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Api_Testing_Regression_');
+function tableData_Api_Testing_Regression_() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(26);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'VerifyEditUserDetails')
+data.setCell(0, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(0, 3, 95831);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'addEducation')
+data.setCell(1, 2, 'OrangeHrm.Admin.Education.AddEducationTest')
+data.setCell(1, 3, 67425);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'addLicence')
+data.setCell(2, 2, 'OrangeHrm.Admin.Qualifications.AddLicenceTest')
+data.setCell(2, 3, 58497);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'VerifyDeleteIcon')
+data.setCell(3, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(3, 3, 41634);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyUsersHasEditIcon')
+data.setCell(4, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(4, 3, 39978);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'searchUserRole')
+data.setCell(5, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(5, 3, 30296);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'VerifyUserNamesAreInAsendingOrder')
+data.setCell(6, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(6, 3, 28031);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'VerifyUserNamesAreInDescendingOrder')
+data.setCell(7, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(7, 3, 27281);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'VarifyUserNameIsNull')
+data.setCell(8, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(8, 3, 25666);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyUserNameIsUniqueInTheList')
+data.setCell(9, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(9, 3, 24054);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyUsersHasDeleteIcon')
+data.setCell(10, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(10, 3, 23354);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'checkFilters')
+data.setCell(11, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(11, 3, 20286);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'searchStatus')
+data.setCell(12, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(12, 3, 17764);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyUserStatusIsNotNull')
+data.setCell(13, 2, 'OrangeHrm.Admin.UserTest.UserListTest')
+data.setCell(13, 3, 16332);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyAPI')
+data.setCell(14, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(14, 3, 3887);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'getStoreId')
+data.setCell(15, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(15, 3, 2805);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'put_UpdateUserByUsername')
+data.setCell(16, 2, 'OrangeHrm.api.UserApiTest')
+data.setCell(16, 3, 2717);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'getStoreInventoryApi')
+data.setCell(17, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(17, 3, 2559);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'deleteStoreId')
+data.setCell(18, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(18, 3, 2538);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'getPetApiTest')
+data.setCell(19, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(19, 3, 1575);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'put_UpdateUserWithValiduserid')
+data.setCell(20, 2, 'OrangeHrm.api.UserApiTest')
+data.setCell(20, 3, 1290);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'put_UpdateUserWithValiduserid')
+data.setCell(21, 2, 'OrangeHrm.api.UserApiTest')
+data.setCell(21, 3, 1279);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'put_UpdateUserWithEmptyUserId')
+data.setCell(22, 2, 'OrangeHrm.api.UserApiTest')
+data.setCell(22, 3, 1249);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'put_UpdateUserWithValiduserid')
+data.setCell(23, 2, 'OrangeHrm.api.UserApiTest')
+data.setCell(23, 3, 1239);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'postPetApiTest')
+data.setCell(24, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(24, 3, 1238);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'postStoreOrderApi')
+data.setCell(25, 2, 'OrangeHrm.api.ApiTest')
+data.setCell(25, 3, 1238);
+window.suiteTableData['Api_Testing_Regression_']= { tableData: data, tableDiv: 'times-div-Api_Testing_Regression_'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 9 minutes</span>
+              <div id="times-div-Api_Testing_Regression_">
+              </div> <!-- times-div-Api_Testing_Regression_ -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Api Testing Regression </span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">8 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">OrangeHrm.Admin.Qualifications.AddLicenceTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">OrangeHrm.api.ApiTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">beforesuite1</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">OrangeHrm.Admin.UserTest.AddNewUserTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">addNewUserTest</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">OrangeHrm.Admin.Education.AddEducationTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">OrangeHrm.Admin.UserTest.UserListTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">verifyUserDetails</span>
+                <br/>
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+                <span class="ignored-method-name">searchEmployeeName</span>
+                <br/>
+                <span class="ignored-method-name">searchUserName</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Api_Testing_Regression_" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.api.UserApiTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">beforesuite1</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.Admin.UserTest.AddNewUserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">beforeSuite</span>
+                <span class="method-start">12 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.api.UserApiTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserByUsername()[pri:0, instance...)</span>
+                <span class="method-start">37 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">put_UpdateUserByUsername</span>
+                <span class="method-start">44 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=put_UpdateUserByUsername status=SUCCESS method=UserApiTest.put_UpdateUserByUsername...)</span>
+                <span class="method-start">2763 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithEmptyUserId()[pri:0, ins...)</span>
+                <span class="method-start">2764 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">put_UpdateUserWithEmptyUserId</span>
+                <span class="method-start">2764 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=put_UpdateUserWithEmptyUserId status=SUCCESS method=UserApiTest.put_UpdateUserWithE...)</span>
+                <span class="method-start">4013 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">put_UpdateUserWithValiduserid(id, 123456)</span>
+                <span class="method-start">4016 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.St...)</span>
+                <span class="method-start">4016 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=put_UpdateUserWithValiduserid status=SUCCESS method=UserApiTest.put_UpdateUserWithV...)</span>
+                <span class="method-start">5307 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">put_UpdateUserWithValiduserid(id, )</span>
+                <span class="method-start">5308 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.St...)</span>
+                <span class="method-start">5308 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=put_UpdateUserWithValiduserid status=SUCCESS method=UserApiTest.put_UpdateUserWithV...)</span>
+                <span class="method-start">6547 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.St...)</span>
+                <span class="method-start">6548 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">put_UpdateUserWithValiduserid(id, null)</span>
+                <span class="method-start">6548 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=put_UpdateUserWithValiduserid status=SUCCESS method=UserApiTest.put_UpdateUserWithV...)</span>
+                <span class="method-start">7828 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.api.ApiTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">loadBaseApi</span>
+                <span class="method-start">7830 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.deleteStoreId()[pri:0, instance:OrangeHrm.api....)</span>
+                <span class="method-start">7830 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">deleteStoreId</span>
+                <span class="method-start">7831 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=deleteStoreId status=SUCCESS method=ApiTest.deleteStoreId()[pri:0, instance:OrangeH...)</span>
+                <span class="method-start">10370 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">getPetApiTest</span>
+                <span class="method-start">10371 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.getPetApiTest()[pri:0, instance:OrangeHrm.api....)</span>
+                <span class="method-start">10371 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=getPetApiTest status=SUCCESS method=ApiTest.getPetApiTest()[pri:0, instance:OrangeH...)</span>
+                <span class="method-start">11947 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">getStoreId</span>
+                <span class="method-start">11948 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.getStoreId()[pri:0, instance:OrangeHrm.api.Api...)</span>
+                <span class="method-start">11948 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=getStoreId status=SUCCESS method=ApiTest.getStoreId()[pri:0, instance:OrangeHrm.api...)</span>
+                <span class="method-start">14754 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">getStoreInventoryApi</span>
+                <span class="method-start">14755 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.getStoreInventoryApi()[pri:0, instance:OrangeH...)</span>
+                <span class="method-start">14755 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=getStoreInventoryApi status=SUCCESS method=ApiTest.getStoreInventoryApi()[pri:0, in...)</span>
+                <span class="method-start">17314 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">postPetApiTest</span>
+                <span class="method-start">17315 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.postPetApiTest()[pri:0, instance:OrangeHrm.api...)</span>
+                <span class="method-start">17315 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=postPetApiTest status=SUCCESS method=ApiTest.postPetApiTest()[pri:0, instance:Orang...)</span>
+                <span class="method-start">18554 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.postStoreOrderApi()[pri:0, instance:OrangeHrm....)</span>
+                <span class="method-start">18556 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">postStoreOrderApi</span>
+                <span class="method-start">18557 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=postStoreOrderApi status=SUCCESS method=ApiTest.postStoreOrderApi()[pri:0, instance...)</span>
+                <span class="method-start">19796 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethode([TestResult name={null} status=CREATED method=ApiTest.verifyAPI()[pri:0, instance:OrangeHrm.api.ApiT...)</span>
+                <span class="method-start">19798 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAPI</span>
+                <span class="method-start">19798 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod([TestResult name=verifyAPI status=SUCCESS method=ApiTest.verifyAPI()[pri:0, instance:OrangeHrm.api.A...)</span>
+                <span class="method-start">23685 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.Admin.UserTest.UserListTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.VarifyUserNameIsNull()[pri:0, instance:Or...)</span>
+                <span class="method-start">23889 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">VarifyUserNameIsNull</span>
+                <span class="method-start">28900 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">54678 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.VerifyDeleteIcon()[pri:0, instance:Orange...)</span>
+                <span class="method-start">55026 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">VerifyDeleteIcon</span>
+                <span class="method-start">59613 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">101363 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.VerifyEditUserDetails()[pri:0, instance:O...)</span>
+                <span class="method-start">101628 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">VerifyEditUserDetails</span>
+                <span class="method-start">109983 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">205913 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.VerifyUserNamesAreInAsendingOrder()[pri:0...)</span>
+                <span class="method-start">206171 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">VerifyUserNamesAreInAsendingOrder</span>
+                <span class="method-start">212498 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">240630 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.VerifyUserNamesAreInDescendingOrder()[pri...)</span>
+                <span class="method-start">240865 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">VerifyUserNamesAreInDescendingOrder</span>
+                <span class="method-start">245765 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">273146 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.checkFilters()[pri:0, instance:OrangeHrm....)</span>
+                <span class="method-start">273353 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">checkFilters</span>
+                <span class="method-start">277383 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">297764 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.searchStatus()[pri:0, instance:OrangeHrm....)</span>
+                <span class="method-start">297989 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">searchStatus</span>
+                <span class="method-start">301947 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">319832 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.searchUserRole()[pri:0, instance:OrangeHr...)</span>
+                <span class="method-start">320035 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">searchUserRole</span>
+                <span class="method-start">324987 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">355401 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.verifyUserNameIsUniqueInTheList()[pri:0, ...)</span>
+                <span class="method-start">355763 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserNameIsUniqueInTheList</span>
+                <span class="method-start">359961 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">384112 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.verifyUserStatusIsNotNull()[pri:0, instan...)</span>
+                <span class="method-start">384398 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserStatusIsNotNull</span>
+                <span class="method-start">388468 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">404880 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.verifyUsersHasDeleteIcon()[pri:0, instanc...)</span>
+                <span class="method-start">405099 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyUsersHasDeleteIcon</span>
+                <span class="method-start">411551 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">434990 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=UserListTest.verifyUsersHasEditIcon()[pri:0, instance:...)</span>
+                <span class="method-start">435239 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyUsersHasEditIcon</span>
+                <span class="method-start">442233 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">482311 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.Admin.Education.AddEducationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=AddEducationTest.addEducation()[pri:0, instance:Orange...)</span>
+                <span class="method-start">482596 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addEducation</span>
+                <span class="method-start">488399 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">555928 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">OrangeHrm.Admin.Qualifications.AddLicenceTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforemethod([TestResult name={null} status=CREATED method=AddLicenceTest.addLicence()[pri:0, instance:OrangeHrm....)</span>
+                <span class="method-start">556189 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addLicence</span>
+                <span class="method-start">561350 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">aftermethod</span>
+                <span class="method-start">619963 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

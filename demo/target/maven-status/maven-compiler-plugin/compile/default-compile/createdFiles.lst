@@ -1,0 +1,14 @@
+pages\OrangeHrm\OrangeHrmBase.class
+core\ExtentListener.class
+pages\OrangeHrm\LoginPage.class
+pages\OrangeHrm\Dashboard\DashboardPage.class
+core\UIBasePage.class
+pages\OrangeHrm\Admin\UserManagement\Users\UserListPage$1.class
+core\BaseTest.class
+pages\OrangeHrm\Admin\Qualifications\AddLicensePage.class
+models\EnvConfig.class
+core\ExtentManager.class
+pages\OrangeHrm\Admin\UserManagement\Users\EditUserDetailsPage.class
+pages\OrangeHrm\Admin\UserManagement\Users\AddNewUserPage.class
+pages\OrangeHrm\Admin\UserManagement\Users\UserListPage.class
+pages\OrangeHrm\Admin\Education\AddEducationPage.class

@@ -1,0 +1,5 @@
+OrangeHrm\Admin\Education\AddEducationTest.class
+OrangeHrm\Admin\Qualifications\AddLicenceTest.class
+OrangeHrm\Admin\UserTest\UserListTest.class
+OrangeHrm\Admin\UserTest\AddNewUserTest.class
+OrangeHrm\Login\LoginTest.class

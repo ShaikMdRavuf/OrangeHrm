@@ -1,0 +1,99 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Api Testing Regression </th></tr>
+<tr><td><a href="#t0">Api Tests</a></td><td class="num">12</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">23,672</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Ui Automations</a></td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num attn">6</td><td class="num">596,299</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">20</th><th class="num">0</th><th class="num">0</th><th class="num attn">6</th><th class="num">619,971</th><th colspan="2"></th></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Api Testing Regression </th></tr></tbody><tbody id="t0"><tr><th colspan="4">Api Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="7">OrangeHrm.api.ApiTest</td><td><a href="#m0">deleteStoreId</a></td><td rowspan="1">1796108506300</td><td rowspan="1">2538</td></tr><tr class="passedeven"><td><a href="#m1">getPetApiTest</a></td><td rowspan="1">1796108508840</td><td rowspan="1">1575</td></tr><tr class="passedeven"><td><a href="#m2">getStoreId</a></td><td rowspan="1">1796108510417</td><td rowspan="1">2805</td></tr><tr class="passedeven"><td><a href="#m3">getStoreInventoryApi</a></td><td rowspan="1">1796108513224</td><td rowspan="1">2559</td></tr><tr class="passedeven"><td><a href="#m4">postPetApiTest</a></td><td rowspan="1">1796108515784</td><td rowspan="1">1238</td></tr><tr class="passedeven"><td><a href="#m5">postStoreOrderApi</a></td><td rowspan="1">1796108517026</td><td rowspan="1">1238</td></tr><tr class="passedeven"><td><a href="#m6">verifyAPI</a></td><td rowspan="1">1796108518267</td><td rowspan="1">3887</td></tr><tr class="passedodd"><td rowspan="5">OrangeHrm.api.UserApiTest</td><td><a href="#m7">put_UpdateUserByUsername</a></td><td rowspan="1">1796108498513</td><td rowspan="1">2717</td></tr><tr class="passedodd"><td><a href="#m8">put_UpdateUserWithEmptyUserId</a></td><td rowspan="1">1796108501233</td><td rowspan="1">1249</td></tr><tr class="passedodd"><td><a href="#m9">put_UpdateUserWithValiduserid</a></td><td rowspan="3">1796108505017</td><td rowspan="3">1279</td></tr><tr class="passedodd"><td><a href="#m10">put_UpdateUserWithValiduserid</a></td></tr><tr class="passedodd"><td><a href="#m11">put_UpdateUserWithValiduserid</a></td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Ui Automations &#8212; failed</th></tr><tr class="failedeven"><td rowspan="6">OrangeHrm.Admin.UserTest.UserListTest</td><td><a href="#m12">VarifyUserNameIsNull</a></td><td rowspan="1">1796108527369</td><td rowspan="1">25666</td></tr><tr class="failedeven"><td><a href="#m13">VerifyDeleteIcon</a></td><td rowspan="1">1796108558082</td><td rowspan="1">41634</td></tr><tr class="failedeven"><td><a href="#m14">VerifyUserNamesAreInAsendingOrder</a></td><td rowspan="1">1796108710967</td><td rowspan="1">28031</td></tr><tr class="failedeven"><td><a href="#m15">VerifyUserNamesAreInDescendingOrder</a></td><td rowspan="1">1796108744234</td><td rowspan="1">27281</td></tr><tr class="failedeven"><td><a href="#m16">verifyUsersHasDeleteIcon</a></td><td rowspan="1">1796108910020</td><td rowspan="1">23354</td></tr><tr class="failedeven"><td><a href="#m17">verifyUsersHasEditIcon</a></td><td rowspan="1">1796108940702</td><td rowspan="1">39978</td></tr><tr><th colspan="4">Ui Automations &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">OrangeHrm.Admin.Education.AddEducationTest</td><td><a href="#m18">addEducation</a></td><td rowspan="1">1796108986868</td><td rowspan="1">67425</td></tr><tr class="passedodd"><td rowspan="1">OrangeHrm.Admin.Qualifications.AddLicenceTest</td><td><a href="#m19">addLicence</a></td><td rowspan="1">1796109059819</td><td rowspan="1">58497</td></tr><tr class="passedeven"><td rowspan="6">OrangeHrm.Admin.UserTest.UserListTest</td><td><a href="#m20">VerifyEditUserDetails</a></td><td rowspan="1">1796108608452</td><td rowspan="1">95831</td></tr><tr class="passedeven"><td><a href="#m21">checkFilters</a></td><td rowspan="1">1796108775852</td><td rowspan="1">20286</td></tr><tr class="passedeven"><td><a href="#m22">searchStatus</a></td><td rowspan="1">1796108800416</td><td rowspan="1">17764</td></tr><tr class="passedeven"><td><a href="#m23">searchUserRole</a></td><td rowspan="1">1796108823456</td><td rowspan="1">30296</td></tr><tr class="passedeven"><td><a href="#m24">verifyUserNameIsUniqueInTheList</a></td><td rowspan="1">1796108858430</td><td rowspan="1">24054</td></tr><tr class="passedeven"><td><a href="#m25">verifyUserStatusIsNotNull</a></td><td rowspan="1">1796108886937</td><td rowspan="1">16332</td></tr></tbody>
+</table>
+<h2>Api Tests</h2><h3 id="m0">OrangeHrm.api.ApiTest#deleteStoreId</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">OrangeHrm.api.ApiTest#getPetApiTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">OrangeHrm.api.ApiTest#getStoreId</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">OrangeHrm.api.ApiTest#getStoreInventoryApi</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">OrangeHrm.api.ApiTest#postPetApiTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">OrangeHrm.api.ApiTest#postStoreOrderApi</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">OrangeHrm.api.ApiTest#verifyAPI</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">OrangeHrm.api.UserApiTest#put_UpdateUserByUsername</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">OrangeHrm.api.UserApiTest#put_UpdateUserWithEmptyUserId</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">OrangeHrm.api.UserApiTest#put_UpdateUserWithValiduserid</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>id</td><td>null</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">OrangeHrm.api.UserApiTest#put_UpdateUserWithValiduserid</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>id</td><td>123456</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">OrangeHrm.api.UserApiTest#put_UpdateUserWithValiduserid</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>id</td><td></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Ui Automations</h2><h3 id="m12">OrangeHrm.Admin.UserTest.UserListTest#VarifyUserNameIsNull</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 4 UserNamesList are Null  expected [true] but found [false]
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserNameIsNotNull(UserListPage.java:62)
+	at OrangeHrm.Admin.UserTest.UserListTest.VarifyUserNameIsNull(UserListTest.java:201)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">OrangeHrm.Admin.UserTest.UserListTest#VerifyDeleteIcon</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.37)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.25.0&apos;, revision: &apos;8a8aea2337&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;27&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4e159c8946f6bd7080892bb75fe9b223, isElementDisplayed {id=f.1610176E06ADB4D511C794A42DC8AED3.d.D182A8D8E985CFDDB121DE705757AC65.e.2868}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\shaik\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61699}, goog:processID: 20296, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61699/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4e159c8946f6bd7080892bb75fe9b223)] -&gt; xpath: //div[text()=&apos;add_usr_09b4cb0a&apos;]/ancestor::div[@class=&apos;oxd-table-card&apos;]//button[1]]
+Session ID: 4e159c8946f6bd7080892bb75fe9b223
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at core.UIBasePage.clickElement(UIBasePage.java:78)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.clickOnRandomUserToDelete(UserListPage.java:185)
+	at OrangeHrm.Admin.UserTest.UserListTest.VerifyDeleteIcon(UserListTest.java:288)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">OrangeHrm.Admin.UserTest.UserListTest#VerifyUserNamesAreInAsendingOrder</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError:  UserNames are not sorted : Lists differ at element [29]: qaemp17961061559151 != qa_api_ess_user expected [qaemp17961061559151] but found [qa_api_ess_user]
+	at core.UIBasePage.checkOrderOfText(UIBasePage.java:148)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyOrder_Asc_Desc(UserListPage.java:134)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUsernameIsAscendingOrder(UserListPage.java:138)
+	at OrangeHrm.Admin.UserTest.UserListTest.VerifyUserNamesAreInAsendingOrder(UserListTest.java:256)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">OrangeHrm.Admin.UserTest.UserListTest#VerifyUserNamesAreInDescendingOrder</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError:  UserNames are not sorted : Lists differ at element [0]: add_usr_09b4cb0a != umdjd expected [add_usr_09b4cb0a] but found [umdjd]
+	at core.UIBasePage.checkOrderOfText(UIBasePage.java:148)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyOrder_Asc_Desc(UserListPage.java:134)
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUsernameIsDescendingOrder(UserListPage.java:142)
+	at OrangeHrm.Admin.UserTest.UserListTest.VerifyUserNamesAreInDescendingOrder(UserListTest.java:267)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">OrangeHrm.Admin.UserTest.UserListTest#verifyUsersHasDeleteIcon</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 16 missing of Edit icons expected [true] but found [false]
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserHasEditIcon(UserListPage.java:82)
+	at OrangeHrm.Admin.UserTest.UserListTest.verifyUsersHasDeleteIcon(UserListTest.java:234)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">OrangeHrm.Admin.UserTest.UserListTest#verifyUsersHasEditIcon</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 15 missing of Edit icons expected [true] but found [false]
+	at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserHasEditIcon(UserListPage.java:82)
+	at OrangeHrm.Admin.UserTest.UserListTest.verifyUsersHasEditIcon(UserListTest.java:220)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">OrangeHrm.Admin.Education.AddEducationTest#addEducation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">OrangeHrm.Admin.Qualifications.AddLicenceTest#addLicence</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m20">OrangeHrm.Admin.UserTest.UserListTest#VerifyEditUserDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m21">OrangeHrm.Admin.UserTest.UserListTest#checkFilters</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m22">OrangeHrm.Admin.UserTest.UserListTest#searchStatus</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m23">OrangeHrm.Admin.UserTest.UserListTest#searchUserRole</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m24">OrangeHrm.Admin.UserTest.UserListTest#verifyUserNameIsUniqueInTheList</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m25">OrangeHrm.Admin.UserTest.UserListTest#verifyUserStatusIsNotNull</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

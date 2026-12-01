@@ -1,0 +1,16 @@
+<!-- resources 
+https://www.geeksforgeeks.org/software-testing/how-to-create-test-suite-in-testng/ 
+-->
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Ui Automation">
+       <test name="add new user regression">       
+              <classes>
+                      <class name="OrangeHrm.Admin.UserTest.AddNewUserTest"/>  
+                      <class name="OrangeHrm.Admin.UserTest.UserListTest"/>
+                      <class name="OrangeHrm.Education.AddEducationTest"/>
+                      <class name="OrangeHrm.AddLicenceTest"/>
+              </classes>
+      </test>
+</suite>

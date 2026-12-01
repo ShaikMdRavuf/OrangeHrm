@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="OrangeHrm.Admin.Education.AddEducationTest">
+        <methods>
+          <include name="beforemethod"/>
+          <include name="beforeSuite"/>
+          <include name="aftermethod"/>
+          <include name="addEducation"/>
+        </methods>
+      </class> <!-- OrangeHrm.Admin.Education.AddEducationTest -->
+      <class name="OrangeHrm.Admin.UserTest.UserListTest">
+        <methods>
+          <include name="beforemethod"/>
+          <include name="beforeSuite"/>
+          <include name="aftermethod"/>
+          <include name="VerifyUserNamesAreInDescendingOrder"/>
+        </methods>
+      </class> <!-- OrangeHrm.Admin.UserTest.UserListTest -->
+      <class name="OrangeHrm.Admin.Qualifications.AddLicenceTest">
+        <methods>
+          <include name="beforemethod"/>
+          <include name="beforeSuite"/>
+          <include name="aftermethod"/>
+          <include name="addLicence"/>
+        </methods>
+      </class> <!-- OrangeHrm.Admin.Qualifications.AddLicenceTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

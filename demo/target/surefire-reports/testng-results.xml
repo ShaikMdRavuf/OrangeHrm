@@ -1,0 +1,955 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="26" passed="20" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T12:31:38 IST" name="Api Testing Regression " finished-at="2026-12-01T12:41:58 IST" duration-ms="620173">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T12:31:38 IST" name="Api Tests" finished-at="2026-12-01T12:32:02 IST" duration-ms="23672">
+      <class name="OrangeHrm.api.UserApiTest">
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:38 IST" name="beforemethode" finished-at="2026-12-01T12:31:38 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserByUsername()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method signature="put_UpdateUserByUsername()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:38 IST" name="put_UpdateUserByUsername" finished-at="2026-12-01T12:31:41 IST" duration-ms="2717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- put_UpdateUserByUsername -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:41 IST" name="aftermethod" finished-at="2026-12-01T12:31:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=put_UpdateUserByUsername status=SUCCESS method=UserApiTest.put_UpdateUserByUsername()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="put_UpdateUserWithEmptyUserId()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:41 IST" name="put_UpdateUserWithEmptyUserId" finished-at="2026-12-01T12:31:42 IST" duration-ms="1249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- put_UpdateUserWithEmptyUserId -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:41 IST" name="beforemethode" finished-at="2026-12-01T12:31:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithEmptyUserId()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:42 IST" name="aftermethod" finished-at="2026-12-01T12:31:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=put_UpdateUserWithEmptyUserId status=SUCCESS method=UserApiTest.put_UpdateUserWithEmptyUserId()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:42 IST" name="put_UpdateUserWithValiduserid" data-provider="userid" finished-at="2026-12-01T12:31:43 IST" duration-ms="1290" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[id]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- put_UpdateUserWithValiduserid -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:42 IST" name="beforemethode" finished-at="2026-12-01T12:31:42 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:43 IST" name="aftermethod" finished-at="2026-12-01T12:31:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=put_UpdateUserWithValiduserid status=SUCCESS method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:43 IST" name="put_UpdateUserWithValiduserid" data-provider="userid" finished-at="2026-12-01T12:31:45 IST" duration-ms="1239" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[id]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- put_UpdateUserWithValiduserid -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:43 IST" name="beforemethode" finished-at="2026-12-01T12:31:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:45 IST" name="aftermethod" finished-at="2026-12-01T12:31:45 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=put_UpdateUserWithValiduserid status=SUCCESS method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:45 IST" name="put_UpdateUserWithValiduserid" data-provider="userid" finished-at="2026-12-01T12:31:46 IST" duration-ms="1279" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[id]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- put_UpdateUserWithValiduserid -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:45 IST" name="beforemethode" finished-at="2026-12-01T12:31:45 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:46 IST" name="aftermethod" finished-at="2026-12-01T12:31:46 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=put_UpdateUserWithValiduserid status=SUCCESS method=UserApiTest.put_UpdateUserWithValiduserid(java.lang.String,java.lang.String)[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+      </class> <!-- OrangeHrm.api.UserApiTest -->
+      <class name="OrangeHrm.api.ApiTest">
+        <test-method is-config="true" signature="loadBaseApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:46 IST" name="loadBaseApi" finished-at="2026-12-01T12:31:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadBaseApi -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:46 IST" name="beforemethode" finished-at="2026-12-01T12:31:46 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.deleteStoreId()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method signature="deleteStoreId()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:46 IST" name="deleteStoreId" finished-at="2026-12-01T12:31:48 IST" duration-ms="2538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteStoreId -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:48 IST" name="aftermethod" finished-at="2026-12-01T12:31:48 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deleteStoreId status=SUCCESS method=ApiTest.deleteStoreId()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="getPetApiTest()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:48 IST" name="getPetApiTest" finished-at="2026-12-01T12:31:50 IST" duration-ms="1575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getPetApiTest -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:48 IST" name="beforemethode" finished-at="2026-12-01T12:31:48 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.getPetApiTest()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:50 IST" name="aftermethod" finished-at="2026-12-01T12:31:50 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getPetApiTest status=SUCCESS method=ApiTest.getPetApiTest()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="getStoreId()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:50 IST" name="getStoreId" finished-at="2026-12-01T12:31:53 IST" duration-ms="2805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getStoreId -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:50 IST" name="beforemethode" finished-at="2026-12-01T12:31:50 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.getStoreId()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:53 IST" name="aftermethod" finished-at="2026-12-01T12:31:53 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getStoreId status=SUCCESS method=ApiTest.getStoreId()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="getStoreInventoryApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:53 IST" name="getStoreInventoryApi" finished-at="2026-12-01T12:31:55 IST" duration-ms="2559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getStoreInventoryApi -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:53 IST" name="beforemethode" finished-at="2026-12-01T12:31:53 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.getStoreInventoryApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:55 IST" name="aftermethod" finished-at="2026-12-01T12:31:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getStoreInventoryApi status=SUCCESS method=ApiTest.getStoreInventoryApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="postPetApiTest()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:55 IST" name="postPetApiTest" finished-at="2026-12-01T12:31:57 IST" duration-ms="1238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postPetApiTest -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:55 IST" name="beforemethode" finished-at="2026-12-01T12:31:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.postPetApiTest()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:57 IST" name="aftermethod" finished-at="2026-12-01T12:31:57 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=postPetApiTest status=SUCCESS method=ApiTest.postPetApiTest()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:57 IST" name="beforemethode" finished-at="2026-12-01T12:31:57 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.postStoreOrderApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method signature="postStoreOrderApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:57 IST" name="postStoreOrderApi" finished-at="2026-12-01T12:31:58 IST" duration-ms="1238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postStoreOrderApi -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:58 IST" name="aftermethod" finished-at="2026-12-01T12:31:58 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=postStoreOrderApi status=SUCCESS method=ApiTest.postStoreOrderApi()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method signature="verifyAPI()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:58 IST" name="verifyAPI" finished-at="2026-12-01T12:32:02 IST" duration-ms="3887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAPI -->
+        <test-method is-config="true" signature="beforemethode(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:31:58 IST" name="beforemethode" finished-at="2026-12-01T12:31:58 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=ApiTest.verifyAPI()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethode -->
+        <test-method is-config="true" signature="aftermethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.api.ApiTest@48e4374]" started-at="2026-12-01T12:32:02 IST" name="aftermethod" finished-at="2026-12-01T12:32:02 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAPI status=SUCCESS method=ApiTest.verifyAPI()[pri:0, instance:OrangeHrm.api.ApiTest@48e4374] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+      </class> <!-- OrangeHrm.api.ApiTest -->
+    </test> <!-- Api Tests -->
+    <test started-at="2026-12-01T12:32:02 IST" name="Ui Automations" finished-at="2026-12-01T12:41:58 IST" duration-ms="596299">
+      <class name="OrangeHrm.Admin.UserTest.AddNewUserTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:OrangeHrm.Admin.UserTest.AddNewUserTest@cecf639]" started-at="2026-12-01T12:31:38 IST" name="beforeSuite" finished-at="2026-12-01T12:31:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+      </class> <!-- OrangeHrm.Admin.UserTest.AddNewUserTest -->
+      <class name="OrangeHrm.api.UserApiTest">
+        <test-method is-config="true" signature="beforesuite1()[pri:0, instance:OrangeHrm.api.UserApiTest@5ae50ce6]" started-at="2026-12-01T12:31:38 IST" name="beforesuite1" finished-at="2026-12-01T12:31:38 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforesuite1 -->
+      </class> <!-- OrangeHrm.api.UserApiTest -->
+      <class name="OrangeHrm.Admin.Education.AddEducationTest">
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.Education.AddEducationTest@7ce026d3]" started-at="2026-12-01T12:39:41 IST" name="beforemethod" finished-at="2026-12-01T12:39:46 IST" duration-ms="5803" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=AddEducationTest.addEducation()[pri:0, instance:OrangeHrm.Admin.Education.AddEducationTest@7ce026d3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="addEducation()[pri:0, instance:OrangeHrm.Admin.Education.AddEducationTest@7ce026d3]" started-at="2026-12-01T12:39:46 IST" name="addEducation" finished-at="2026-12-01T12:40:54 IST" duration-ms="67425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEducation -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.Education.AddEducationTest@7ce026d3]" started-at="2026-12-01T12:40:54 IST" name="aftermethod" finished-at="2026-12-01T12:40:54 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+      </class> <!-- OrangeHrm.Admin.Education.AddEducationTest -->
+      <class name="OrangeHrm.Admin.UserTest.UserListTest">
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:32:02 IST" name="beforemethod" finished-at="2026-12-01T12:32:07 IST" duration-ms="5011" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.VarifyUserNameIsNull()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="VarifyUserNameIsNull()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:32:07 IST" name="VarifyUserNameIsNull" finished-at="2026-12-01T12:32:33 IST" duration-ms="25666" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[4 UserNamesList are Null  expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 4 UserNamesList are Null  expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserNameIsNotNull(UserListPage.java:62)
+at OrangeHrm.Admin.UserTest.UserListTest.VarifyUserNameIsNull(UserListTest.java:201)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VarifyUserNameIsNull -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:32:33 IST" name="aftermethod" finished-at="2026-12-01T12:32:33 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:32:33 IST" name="beforemethod" finished-at="2026-12-01T12:32:38 IST" duration-ms="4587" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.VerifyDeleteIcon()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="VerifyDeleteIcon()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:32:38 IST" name="VerifyDeleteIcon" finished-at="2026-12-01T12:33:19 IST" duration-ms="41634" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.37)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4e159c8946f6bd7080892bb75fe9b223, isElementDisplayed {id=f.1610176E06ADB4D511C794A42DC8AED3.d.D182A8D8E985CFDDB121DE705757AC65.e.2868}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\shaik\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61699}, goog:processID: 20296, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61699/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4e159c8946f6bd7080892bb75fe9b223)] -> xpath: //div[text()='add_usr_09b4cb0a']/ancestor::div[@class='oxd-table-card']//button[1]]
+Session ID: 4e159c8946f6bd7080892bb75fe9b223]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.37)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4e159c8946f6bd7080892bb75fe9b223, isElementDisplayed {id=f.1610176E06ADB4D511C794A42DC8AED3.d.D182A8D8E985CFDDB121DE705757AC65.e.2868}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\shaik\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61699}, goog:processID: 20296, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61699/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (4e159c8946f6bd7080892bb75fe9b223)] -> xpath: //div[text()='add_usr_09b4cb0a']/ancestor::div[@class='oxd-table-card']//button[1]]
+Session ID: 4e159c8946f6bd7080892bb75fe9b223
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at core.UIBasePage.clickElement(UIBasePage.java:78)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.clickOnRandomUserToDelete(UserListPage.java:185)
+at OrangeHrm.Admin.UserTest.UserListTest.VerifyDeleteIcon(UserListTest.java:288)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyDeleteIcon -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:33:19 IST" name="aftermethod" finished-at="2026-12-01T12:33:20 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:33:20 IST" name="beforemethod" finished-at="2026-12-01T12:33:28 IST" duration-ms="8355" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.VerifyEditUserDetails()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="VerifyEditUserDetails()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:33:28 IST" name="VerifyEditUserDetails" finished-at="2026-12-01T12:35:04 IST" duration-ms="95831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyEditUserDetails -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:35:04 IST" name="aftermethod" finished-at="2026-12-01T12:35:04 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:35:04 IST" name="beforemethod" finished-at="2026-12-01T12:35:10 IST" duration-ms="6327" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.VerifyUserNamesAreInAsendingOrder()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="VerifyUserNamesAreInAsendingOrder()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:35:10 IST" name="VerifyUserNamesAreInAsendingOrder" finished-at="2026-12-01T12:35:38 IST" duration-ms="28031" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ UserNames are not sorted : Lists differ at element [29]: qaemp17961061559151 != qa_api_ess_user expected [qaemp17961061559151] but found [qa_api_ess_user]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError:  UserNames are not sorted : Lists differ at element [29]: qaemp17961061559151 != qa_api_ess_user expected [qaemp17961061559151] but found [qa_api_ess_user]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:1644)
+at core.UIBasePage.checkOrderOfText(UIBasePage.java:148)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyOrder_Asc_Desc(UserListPage.java:134)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUsernameIsAscendingOrder(UserListPage.java:138)
+at OrangeHrm.Admin.UserTest.UserListTest.VerifyUserNamesAreInAsendingOrder(UserListTest.java:256)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyUserNamesAreInAsendingOrder -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:35:39 IST" name="aftermethod" finished-at="2026-12-01T12:35:39 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:35:39 IST" name="beforemethod" finished-at="2026-12-01T12:35:44 IST" duration-ms="4900" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.VerifyUserNamesAreInDescendingOrder()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="VerifyUserNamesAreInDescendingOrder()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:35:44 IST" name="VerifyUserNamesAreInDescendingOrder" finished-at="2026-12-01T12:36:11 IST" duration-ms="27281" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ UserNames are not sorted : Lists differ at element [0]: add_usr_09b4cb0a != umdjd expected [add_usr_09b4cb0a] but found [umdjd]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError:  UserNames are not sorted : Lists differ at element [0]: add_usr_09b4cb0a != umdjd expected [add_usr_09b4cb0a] but found [umdjd]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:1644)
+at core.UIBasePage.checkOrderOfText(UIBasePage.java:148)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyOrder_Asc_Desc(UserListPage.java:134)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUsernameIsDescendingOrder(UserListPage.java:142)
+at OrangeHrm.Admin.UserTest.UserListTest.VerifyUserNamesAreInDescendingOrder(UserListTest.java:267)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyUserNamesAreInDescendingOrder -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:11 IST" name="aftermethod" finished-at="2026-12-01T12:36:11 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:11 IST" name="beforemethod" finished-at="2026-12-01T12:36:15 IST" duration-ms="4030" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.checkFilters()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="checkFilters()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:15 IST" name="checkFilters" finished-at="2026-12-01T12:36:36 IST" duration-ms="20286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkFilters -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:36 IST" name="aftermethod" finished-at="2026-12-01T12:36:36 IST" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:36 IST" name="beforemethod" finished-at="2026-12-01T12:36:40 IST" duration-ms="3958" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.searchStatus()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="searchStatus()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:40 IST" name="searchStatus" finished-at="2026-12-01T12:36:58 IST" duration-ms="17764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchStatus -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:58 IST" name="aftermethod" finished-at="2026-12-01T12:36:58 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:36:58 IST" name="beforemethod" finished-at="2026-12-01T12:37:03 IST" duration-ms="4952" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.searchUserRole()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="searchUserRole()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:37:03 IST" name="searchUserRole" finished-at="2026-12-01T12:37:33 IST" duration-ms="30296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchUserRole -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:37:33 IST" name="aftermethod" finished-at="2026-12-01T12:37:34 IST" duration-ms="361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:37:34 IST" name="beforemethod" finished-at="2026-12-01T12:37:38 IST" duration-ms="4198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.verifyUserNameIsUniqueInTheList()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="verifyUserNameIsUniqueInTheList()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:37:38 IST" name="verifyUserNameIsUniqueInTheList" finished-at="2026-12-01T12:38:02 IST" duration-ms="24054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserNameIsUniqueInTheList -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:02 IST" name="aftermethod" finished-at="2026-12-01T12:38:02 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:02 IST" name="beforemethod" finished-at="2026-12-01T12:38:06 IST" duration-ms="4070" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.verifyUserStatusIsNotNull()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="verifyUserStatusIsNotNull()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:06 IST" name="verifyUserStatusIsNotNull" finished-at="2026-12-01T12:38:23 IST" duration-ms="16332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserStatusIsNotNull -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:23 IST" name="aftermethod" finished-at="2026-12-01T12:38:23 IST" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:23 IST" name="beforemethod" finished-at="2026-12-01T12:38:30 IST" duration-ms="6450" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.verifyUsersHasDeleteIcon()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="verifyUsersHasDeleteIcon()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:30 IST" name="verifyUsersHasDeleteIcon" finished-at="2026-12-01T12:38:53 IST" duration-ms="23354" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[16 missing of Edit icons expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 16 missing of Edit icons expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserHasEditIcon(UserListPage.java:82)
+at OrangeHrm.Admin.UserTest.UserListTest.verifyUsersHasDeleteIcon(UserListTest.java:234)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUsersHasDeleteIcon -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:53 IST" name="aftermethod" finished-at="2026-12-01T12:38:53 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:38:53 IST" name="beforemethod" finished-at="2026-12-01T12:39:00 IST" duration-ms="6994" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=UserListTest.verifyUsersHasEditIcon()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="verifyUsersHasEditIcon()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:39:00 IST" name="verifyUsersHasEditIcon" finished-at="2026-12-01T12:39:40 IST" duration-ms="39978" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[15 missing of Edit icons expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 15 missing of Edit icons expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at pages.OrangeHrm.Admin.UserManagement.Users.UserListPage.verifyUserHasEditIcon(UserListPage.java:82)
+at OrangeHrm.Admin.UserTest.UserListTest.verifyUsersHasEditIcon(UserListTest.java:220)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUsersHasEditIcon -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.UserTest.UserListTest@1caa0244]" started-at="2026-12-01T12:39:40 IST" name="aftermethod" finished-at="2026-12-01T12:39:41 IST" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+      </class> <!-- OrangeHrm.Admin.UserTest.UserListTest -->
+      <class name="OrangeHrm.Admin.Qualifications.AddLicenceTest">
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestResult)[pri:0, instance:OrangeHrm.Admin.Qualifications.AddLicenceTest@7ce69770]" started-at="2026-12-01T12:40:54 IST" name="beforemethod" finished-at="2026-12-01T12:40:59 IST" duration-ms="5161" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=AddLicenceTest.addLicence()[pri:0, instance:OrangeHrm.Admin.Qualifications.AddLicenceTest@7ce69770] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="addLicence()[pri:0, instance:OrangeHrm.Admin.Qualifications.AddLicenceTest@7ce69770]" started-at="2026-12-01T12:40:59 IST" name="addLicence" finished-at="2026-12-01T12:41:58 IST" duration-ms="58497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addLicence -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:OrangeHrm.Admin.Qualifications.AddLicenceTest@7ce69770]" started-at="2026-12-01T12:41:58 IST" name="aftermethod" finished-at="2026-12-01T12:41:58 IST" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+      </class> <!-- OrangeHrm.Admin.Qualifications.AddLicenceTest -->
+    </test> <!-- Ui Automations -->
+  </suite> <!-- Api Testing Regression  -->
+</testng-results>
